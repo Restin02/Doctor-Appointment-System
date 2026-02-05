@@ -1,0 +1,4 @@
+1001	Restin_Rajesh	21	Male	Kunnumpurath(H)	Kalathipady	9846034392
+1002	Reuben_Thomas_Rajesh	12	Male	Kunnumpurath(H)	Kalathipady	9744684187
+1003	Ashmith_Mahesh	19	Male	Villa	Mariyapally	9874562455
+1004	Riya_Sara	20	Female	Saintgits_Collage	Kottayam	987541236

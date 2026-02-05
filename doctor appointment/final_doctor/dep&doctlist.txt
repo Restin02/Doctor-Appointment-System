@@ -1,0 +1,4 @@
+11	Cardiology	Dr.Rajeev_Abraham	7	MBBS,DM(Cardilogy)
+12	Cardiology	Dr.Karthika_Remash	5	MBBS,DM(Cardilogy)
+21	Neurology	Dr.Angel_Thomas	8	MBBS,DNB(Neurology)
+22	Neurology	Dr.Julie_Elizebath	10	MBBS,DNB(Neurology)
